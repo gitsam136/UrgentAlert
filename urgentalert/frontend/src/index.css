@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background: #F7F8FA;
+  color: #14213D;
+  font-family: 'Inter', sans-serif;
+}
+
+@layer components {
+  .input {
+    @apply w-full border border-line rounded-lg px-3 py-2.5 text-sm text-ink bg-white
+           focus:outline-none focus:ring-2 focus:ring-alert/30 focus:border-alert transition-colors;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-radar1, .animate-radar2, .animate-radar3, .animate-pulseDot {
+    animation: none !important;
+  }
+}
